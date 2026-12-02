@@ -55427,20 +55427,24 @@
         "how_calculated": "<p>Number of hospital discharges among patients aged 18 years and older with a principal ICD-10-CM diagnosis of diabetes with short-term complications (ketoacidosis, hyperosmolarity, or coma), excluding obstetric hospitalizations and transfers from other institutions. This is Prevention Quality Indicator (PQI) 01. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55450,7 +55454,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -55462,11 +55471,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -55490,20 +55499,24 @@
         "how_calculated": "<p>Number of hospital discharges among patients aged 18 years and older with a principal ICD-10-CM diagnosis of diabetes with short-term complications (ketoacidosis, hyperosmolarity, or coma), excluding obstetric hospitalizations and transfers from other institutions. Expressed as rate per 100,000 adults, age-adjusted to the 2000 Census. This is Prevention Quality Indicator (PQI) 01. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "per 100,000 adults",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55513,7 +55526,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -55525,11 +55543,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -55562,20 +55580,24 @@
         "how_calculated": "<p>Number of hospitalizations for a principal diagnosis of diabetes with long-term complications (renal, eye, neurological, circulatory, other specified, or unspecified), excluding obstetric hospitalizations and transfers from other institutions. This is Prevention Quality Indicator (PQI) 03. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55585,7 +55607,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -55597,11 +55624,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -55625,20 +55652,24 @@
         "how_calculated": "<p>Number of hospitalizations for a principal diagnosis of diabetes with long-term complications (renal, eye, neurological, circulatory, other specified, or unspecified), excluding obstetric hospitalizations and transfers from other institutions. Expressed as rate per 100,000 adults, age-adjusted to the 2000 Census. This is Prevention Quality Indicator (PQI) 03. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "per 100,000 adults",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55648,7 +55679,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -55660,11 +55696,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -55697,20 +55733,24 @@
         "how_calculated": "<p>Number of hospitalizations for a principal diagnosis of diabetes with uncontrolled diabetes without mention of short-term (ketoacidosis, hyperosmolarity, or coma) or long-term (renal, eye, neurological, circulatory, other specified, or unspecified), excluding obstetric hospitalizations and transfers from other institutions. This is Prevention Quality Indicator (PQI) 14. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55720,7 +55760,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -55732,11 +55777,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -55760,20 +55805,24 @@
         "how_calculated": "<p>Number of hospitalizations for a principal diagnosis of diabetes with uncontrolled diabetes without mention of short-term (ketoacidosis, hyperosmolarity, or coma) or long-term (renal, eye, neurological, circulatory, other specified, or unspecified), excluding obstetric hospitalizations and transfers from other institutions. Expressed as rate per 100,000 adults, age-adjusted to the 2000 Census. This is Prevention Quality Indicator (PQI) 14. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "per 100,000 adults",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55783,7 +55832,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -55795,11 +55849,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -55820,32 +55874,36 @@
   },
   {
     "IndicatorID": 2472,
-    "IndicatorName": "Lower extremity amputation (except toes)—diabetes-related",
-    "IndicatorLabel": "Lower extremity amputation (except toes)—diabetes-related",
+    "IndicatorName": "Lower extremity amputation, except toes (diabetes-related)",
+    "IndicatorLabel": "Lower extremity amputation, except toes (diabetes-related)",
     "IndicatorDescription": "Number of hospitalizations for diabetes and a procedure of lower-extremity amputation (except toes).",
     "Comparisons": null,
     "Measures": [
       {
         "MeasureID": 1486,
-        "MeasureName": "Lower extremity amputation (except toes)—diabetes-related, Number",
+        "MeasureName": "Lower extremity amputation, except toes (diabetes-related), Number",
         "MeasurementType": "Number",
         "how_calculated": "<p>Number of hospital discharges for patients ages 18 years and older, with any listed ICD-10-PCS procedure code for lower-extremity amputation (excluding toe amputations) and any listed ICD-10-CM diagnosis code for diabetes, excluding traumatic lower-extremity amputation hospitalizations, obstetric hospitalizations, and transfers from other institutions. This is Prevention Quality Indicator (PQI) 16. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55855,7 +55913,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -55867,11 +55930,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -55890,25 +55953,29 @@
       },
       {
         "MeasureID": 1487,
-        "MeasureName": "Lower extremity amputation (except toes)—diabetes-related, Age-adjusted rate",
+        "MeasureName": "Lower extremity amputation, except toes (diabetes-related), Age-adjusted rate",
         "MeasurementType": "Age-adjusted rate",
         "how_calculated": "<p>Number of hospital discharges for patients ages 18 years and older, with any listed ICD-10-PCS procedure code for lower-extremity amputation (excluding toe amputations) and any listed ICD-10-CM diagnosis code for diabetes, excluding traumatic lower-extremity amputation hospitalizations, obstetric hospitalizations, and transfers from other institutions. Expressed as rate per 100,000 adults, age-adjusted to the 2000 Census. This is Prevention Quality Indicator (PQI) 16. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "per 100,000 adults",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55918,7 +55985,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -55930,11 +56002,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -55967,20 +56039,24 @@
         "how_calculated": "<p>Number of hospital discharges, for patients ages 18 years and older, that meet the inclusion criteria for PQI 01 (Diabetes Short-Term, Complications Admission Rate), PQI 03 (Diabetes Long-Term Complications Admission Rate), PQI 14 (Uncontrolled Diabetes Admission Rate), or PQI 16 (Lower-Extremity Amputation among Patients with Diabetes Rate). Discharges that meet multiple PQI criteria are only counted once. The numerator is the sum of individuals who have been hospitalized for one or more of these conditions. This is PQI (Prevention Quality Indicator) 93. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -55990,7 +56066,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -56002,11 +56083,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -56030,20 +56111,24 @@
         "how_calculated": "<p>Number of hospital discharges, for patients ages 18 years and older, that meet the inclusion criteria for PQI 01 (Diabetes Short-Term, Complications Admission Rate), PQI 03 (Diabetes Long-Term Complications Admission Rate), PQI 14 (Uncontrolled Diabetes Admission Rate), or PQI 16 (Lower-Extremity Amputation among Patients with Diabetes Rate). Discharges that meet multiple PQI criteria are only counted once. Expressed as rate per 100,000 adults, age-adjusted to the 2000 Census. The numerator is the sum of individuals who have been hospitalized for one or more of these conditions. This is PQI (Prevention Quality Indicator) 93. PQIs are used to capture rates of potentially preventable hospitalizations by measuring access to timely and effective primary care. These indicators are calculated using inpatient discharge data, with admissions meeting specific ICD-based definitions as the numerator and a population estimate as the denominator, standardized by age.<\/p><p>The raw data used to produce this publication was purchased from or provided by the New York State Department of Health (NYSDOH). However, the calculations, metrics, conclusions derived, and views expressed herein are those of the author(s) and do not reflect the conclusions or views of NYSDOH. NYSDOH, its employees, officers, and agents make no representation, warranty, or guarantee as to the accuracy, completeness, currency, or suitability of the information provided here.<\/p>",
         "Sources": "Statewide Planning and Research Cooperative System",
         "DisplayType": "per 100,000 adults",
-        "AvailableGeoTypes": ["Borough", "Citywide", "NTA2010"],
+        "AvailableGeoTypes": ["Borough", "CD", "Citywide", "NTA2010"],
         "TrendNoCompare": null,
         "TrendThreshold": null,
-        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298],
+        "AvailableTimePeriodIDs": [45, 46, 47, 48, 49, 289, 296, 298, 334],
         "VisOptions": [
           {
             "Table": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "NTA2010",
@@ -56053,7 +56138,12 @@
             "Map": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298],
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "CD",
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334],
                 "RankReverse": 0
               },
               {
@@ -56065,11 +56155,11 @@
             "Trend": [
               {
                 "GeoType": "Borough",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               },
               {
                 "GeoType": "Citywide",
-                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298]
+                "TimePeriodID": [45, 46, 47, 48, 49, 289, 296, 298, 334]
               }
             ],
             "Links": [
@@ -57519,6 +57609,141 @@
               {
                 "GeoType": null,
                 "TimePeriodID": []
+              }
+            ],
+            "Links": [
+              {
+                "Measures": [
+                  {
+                    "MeasureID": null,
+                    "SecondaryAxis": null
+                  }
+                ],
+                "Disparities": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "IndicatorID": 2483,
+    "IndicatorName": "Adults who did not get needed medical care",
+    "IndicatorLabel": "Adults who did not get needed medical care",
+    "IndicatorDescription": "Adults who needed medical care (including doctor's visits, tests, procedures, prescription medication, and hospitalizations) but did not get it.",
+    "Comparisons": null,
+    "Measures": [
+      {
+        "MeasureID": 1517,
+        "MeasureName": "Adults who did not get needed medical care, Number",
+        "MeasurementType": "Number",
+        "how_calculated": "Estimated number of adults who needed medical care (including doctor's visits, tests, procedures, prescription medication, and hospitalizations) but did not get it.",
+        "Sources": "New York City Community Health Survey (CHS)",
+        "DisplayType": "",
+        "AvailableGeoTypes": ["Borough", "Citywide", "PUMA2010"],
+        "TrendNoCompare": "2021",
+        "TrendThreshold": null,
+        "AvailableTimePeriodIDs": [395],
+        "VisOptions": [
+          {
+            "Table": [
+              {
+                "GeoType": "Borough",
+                "TimePeriodID": [395]
+              },
+              {
+                "GeoType": "Citywide",
+                "TimePeriodID": [395]
+              },
+              {
+                "GeoType": "PUMA2010",
+                "TimePeriodID": [395]
+              }
+            ],
+            "Map": [
+              {
+                "GeoType": "Borough",
+                "TimePeriodID": [395],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "PUMA2010",
+                "TimePeriodID": [395],
+                "RankReverse": 0
+              }
+            ],
+            "Trend": [
+              {
+                "GeoType": "Borough",
+                "TimePeriodID": [395]
+              },
+              {
+                "GeoType": "Citywide",
+                "TimePeriodID": [395]
+              }
+            ],
+            "Links": [
+              {
+                "Measures": [
+                  {
+                    "MeasureID": null,
+                    "SecondaryAxis": null
+                  }
+                ],
+                "Disparities": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "MeasureID": 1518,
+        "MeasureName": "Adults who did not get needed medical care, Percent",
+        "MeasurementType": "Percent",
+        "how_calculated": "Estimated number of adults who needed medical care (including doctor's visits, tests, procedures, prescription medication, and hospitalizations) but did not get it, expressed as a percent of adults.",
+        "Sources": "New York City Community Health Survey (CHS)",
+        "DisplayType": "",
+        "AvailableGeoTypes": ["Borough", "Citywide", "PUMA2010"],
+        "TrendNoCompare": "2021",
+        "TrendThreshold": null,
+        "AvailableTimePeriodIDs": [395],
+        "VisOptions": [
+          {
+            "Table": [
+              {
+                "GeoType": "Borough",
+                "TimePeriodID": [395]
+              },
+              {
+                "GeoType": "Citywide",
+                "TimePeriodID": [395]
+              },
+              {
+                "GeoType": "PUMA2010",
+                "TimePeriodID": [395]
+              }
+            ],
+            "Map": [
+              {
+                "GeoType": "Borough",
+                "TimePeriodID": [395],
+                "RankReverse": 0
+              },
+              {
+                "GeoType": "PUMA2010",
+                "TimePeriodID": [395],
+                "RankReverse": 0
+              }
+            ],
+            "Trend": [
+              {
+                "GeoType": "Borough",
+                "TimePeriodID": [395]
+              },
+              {
+                "GeoType": "Citywide",
+                "TimePeriodID": [395]
               }
             ],
             "Links": [
